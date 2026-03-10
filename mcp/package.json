@@ -1,11 +1,11 @@
 {
-  "name": "@antonytm/figma-mcp-server",
+  "name": "@iflow-mcp/antonytm-figma-mcp-server",
   "mcpName": "io.github.Antonytm/figma-mcp-server",
   "version": "0.1.18",
   "description": "MCP Server for Figma",
-  "main": "./dist/entry.js",
+  "main": "./dist/index.js",
   "bin": {
-    "@antonytm/figma-mcp-server": "./dist/entry.js"
+    "iflow-mcp-antonytm-figma-mcp-server": "./dist/index.js"
   },
   "type": "module",
   "scripts": {
